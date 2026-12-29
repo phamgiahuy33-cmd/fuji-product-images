@@ -1,0 +1,1 @@
+# fuji-product-images
